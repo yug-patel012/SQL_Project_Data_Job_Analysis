@@ -47,6 +47,12 @@ This helps answer: *“What skills show up in the highest-paying Data Analyst po
 
 > Note: This file also includes written insights/comments summarizing common skills observed in the top-paying roles.
 
+Chart:
+
+![Top 10 Most In-Demand Skills for High-Paying Data Analyst Roles (2025)](assets/Code_Generated_Image__2_-0baefd93-3a0c-401b-9cdf-afe9f16d1c71.png)
+
+This highlights which skills appear most frequently across the highest-paying Data Analyst postings (2025).
+
 ### 3. `project_sql/3_top_demanded_skills.sql`
 
 Counts how many times each skill appears across Data Analyst job postings (location = `Anywhere`, `salary_year_avg` not null), then returns the top 5 by demand frequency.
@@ -58,6 +64,14 @@ This helps answer: *“Which skills are most commonly required for Data Analyst 
 Computes the **average salary per skill** for Data Analyst roles (again filtering to `salary_year_avg IS NOT NULL`), then returns the top 25 skills by `AVG(salary_year_avg)`.
 
 This helps answer: *“Which skills are associated with higher pay?”*
+
+Chart:
+
+![Top 10 Paying Skills and Top 10 Most In-Demand Skills](assets/Code_Generated_Image__3_-a51a9b61-8d50-47c5-bb6e-2c68c7dc48ac.png)
+
+![Average Salary by Skill ($)](assets/Code_Generated_Image-824fbcdc-318f-4f3b-829b-3d2891b1adc0.png)
+
+Together, these charts connect market pay signals to skill demand (left) and show average salary associated with specific skills (right).
 
 ### 5. `project_sql/5_optimal_skills.sql`
 
@@ -74,6 +88,12 @@ Then joins them together so you can see, per skill:
 The final results are ordered by `avg_salary DESC`.
 
 This helps answer: *“What are the most ‘optimal’ skills to prioritize based on salary (and also view demand)?”*
+
+Chart:
+
+![Average Annual Salary Associated with Top 10 Most In-Demand Skills](assets/Code_Generated_Image__1_-b0f8435c-1014-42b1-ba45-c6bca7520bd4.png)
+
+This is based on the “optimal skills” join (Q5): demand count + average salary per skill, visualized for the top 10 demanded skills.
 
 ## How to Run
 
